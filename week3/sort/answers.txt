@@ -1,0 +1,11 @@
+sort1 uses: Bubble Sort
+
+How do you know?: because it took  fewer time than sort3(selection sort) to sort the sorted values
+
+sort2 uses: Merge Sort
+
+How do you know?: because for random distribution it took the fewest time among the other sorting algorithms
+
+sort3 uses: Selection Sort
+
+How do you know?: because it took almost similar time to sort the randomly sorted, unsorted and sorted values
